@@ -17,5 +17,7 @@ The system can be described in 2 parts that is:
    - Google Sheets (As Database)
 
 To be able to operate the system, part 2 requires Linux (at least Trusty).
+A working example is shown here: https://www.youtube.com/watch?v=kLG9VKfHryc&t=5s
+
 
 
