@@ -1,8 +1,8 @@
 Welcome to the facelog-visitor-management-face-rec wiki!
 
 The maintainers and developers of this repo is:
--Giorgio Gunawan (grggnwn@gmail.com)
--Vincent Ng (ngkauiin@gmail.com)
+   -Giorgio Gunawan (grggnwn@gmail.com)
+   -Vincent Ng (ngkauiin@gmail.com)
 
 The system can be described in 2 parts that is:
 1. The website that runs on:
